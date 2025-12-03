@@ -1,5 +1,15 @@
 apply plugin: 'elasticsearch.internal-java-rest-test'
 
+/*
+ * IMPORTANT: Before running these tests, you must generate the SAML signing key:
+ * 
+ * cd src/javaRestTest/resources/saml/
+ * bash README.txt
+ * 
+ * This will generate the signing.key file required for SAML authentication tests.
+ * The signing.key file is intentionally not committed for security reasons.
+ */
+
 dependencies {
   javaRestTestImplementation project(':x-pack:plugin:core')
   javaRestTestImplementation project(':x-pack:plugin:security')
